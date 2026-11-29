@@ -6,7 +6,7 @@ specialization, quiver representations, a bounded HOMFLY-PT search, and an
 interactive crossing inspector.
 
 ## Companion preprint: Alex Cao and Joseph Chakib
-[Local HOMFLY-PT Specializations of Quiver F-Polynomials for Two-Strand Torus Links (PDF)](docs/cao-chakib-torus-links.pdf).
+[Local HOMFLY-PT Specializations of Quiver F-Polynomials for Two-Strand Torus Links](docs/images/cao-chakib-torus-links.pdf).
 
 ## Install
 
