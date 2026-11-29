@@ -5,6 +5,9 @@ Spherogram diagram in SageMath. The package also provides Alexander
 specialization, quiver representations, a bounded HOMFLY-PT search, and an
 interactive crossing inspector.
 
+## Companion preprint: Alex Cao and Joseph Chakib
+[Local HOMFLY-PT Specializations of Quiver F-Polynomials for Two-Strand Torus Links (PDF)](docs/cao-chakib-torus-links.pdf).
+
 ## Install
 
 Use SageMath's Python. The examples and tests were verified with SageMath 10.9,
