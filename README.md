@@ -51,6 +51,11 @@ F-polynomial: y1*y5 + y5 + 1
 Alexander specialization: t^-2 - t^-1 + 1
 ```
 
+![Trefoil diagram beside a three-state clock-move graph with arrows labeled 5 and 1](docs/images/trefoil-clock-moves.png)
+
+*The trefoil at fixed segment `0`. Each arrow label gives the segment of
+that clock move.*
+
 The same example is available as `sage -python examples/trefoil.py` after
 installation.
 
@@ -115,6 +120,11 @@ from crossing_inspector import inspect_crossings
 inspector = inspect_crossings(knot, pipeline=simple)
 ```
 
+![Three views of trefoil crossing 0 showing the original crossing, the switched crossing, and the oriented smoothing](docs/images/trefoil-crossing-variants.png)
+
+*The inspector's local view of trefoil crossing `0`. Red marks the selected
+segment in each diagram.*
+
 ### Run a bounded HOMFLY-PT search
 
 ```python
@@ -132,6 +142,20 @@ diagram, segment, weight family, and exponent bounds.
 
 - [Kauffman states and F-polynomials](notebooks/01-kauffman-states-and-f-polynomials.ipynb) introduces the pipeline on the trefoil and figure-eight.
 - [Crossing changes and smoothing](notebooks/02-crossing-changes-and-smoothing.ipynb) runs the inspector and compares the three diagram variants.
+
+## References
+
+The project is inspired by the series by Véronique Bazier-Matte and Ralf
+Schiffler. The first paper gives the knot-quiver construction and the
+F-polynomial specialization to the Alexander polynomial. The sequels study
+the knot cluster and the posets of Kauffman states.
+
+1. *Knot theory and cluster algebras*. Advances in Mathematics 408, Part B
+   (2022), 108609. [DOI](https://doi.org/10.1016/j.aim.2022.108609)
+2. *Knot theory and cluster algebras II: The knot cluster* (2024).
+   [arXiv:2405.16592](https://arxiv.org/abs/2405.16592)
+3. *Knot theory and cluster algebra III: Posets* (2024).
+   [arXiv:2409.11287](https://arxiv.org/abs/2409.11287)
 
 ## Development and scope
 
